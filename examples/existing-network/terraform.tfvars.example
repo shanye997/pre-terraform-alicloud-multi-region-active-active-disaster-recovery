@@ -1,0 +1,21 @@
+# Required: SSH key pair name
+key_pair_name = "my-keypair"
+
+# Optional: Customize network selection
+vpc_name_regex = "^production-vpc"
+security_group_name_regex = "^web-sg"
+
+# Optional: Instance configuration
+number_of_instances = 2
+instance_type = "ecs.g6.large"
+allocate_public_ip = true
+eip_bandwidth = 10
+system_disk_size = 80
+system_disk_category = "cloud_essd"
+
+# Optional: Tags
+tags = {
+  Environment = "production"
+  Project     = "my-project"
+  Owner       = "devops-team"
+}
